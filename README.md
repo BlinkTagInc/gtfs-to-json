@@ -2,7 +2,7 @@
 
 Export GTFS Schedule routes and stops as JSON. Import local ZIP files, directories, or download URLs, or export data already stored in a node-GTFS v5 database.
 
-Uses the same `sources`, `database`, `extensions`, and `reporting` configuration as [node-GTFS v5](https://github.com/BlinkTagInc/node-gtfs), with JSON-specific options under `export`. Requires Node.js 22.18+ (22.x), 24, 26, or a newer compatible version. ESM only.
+Uses the same `sources`, `database`, `extensions`, and `reporting` configuration as [node-GTFS v5](https://github.com/BlinkTagInc/node-gtfs), with JSON-specific options under `export`. Requires Node.js 24.22.3 or later. ESM only.
 
 ## Quick start
 
